@@ -13,11 +13,13 @@ namespace Figuras
         public Form1()
         {
             InitializeComponent();
-            figuras = new Figura[3] 
+            figuras = new Figura[5] 
             {
                 new Circulo(60, escala: 0.7f),
                 new Rectangulo(30,50, escala: 1.0f),
-                new Cuadrado(45, escala: 1.5f),
+                new Cuadrado(45, escala: 1.3f),
+		new TrianguloIsosceles(50, 60, escala: 1.5f),
+		new TrianguloEquilatero(50, escala: 2.0f),
             };
 
         }
@@ -42,7 +44,7 @@ namespace Figuras
                 } while (true);
                 
                 Pen pen = new Pen(color);
-                figuras[i].Dibujar(pen,gr,i * 100, 50);
+                figuras[i].Dibujar(pen,gr,i * 80, 50);
             }
 
         }
