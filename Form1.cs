@@ -15,9 +15,9 @@ namespace Figuras
             InitializeComponent();
             figuras = new Figura[3] 
             {
-                new Circulo(60),
-                new Rectangulo(30,50),
-                new Cuadrado(45),
+                new Circulo(60, escala: 0.7f),
+                new Rectangulo(30,50, escala: 1.0f),
+                new Cuadrado(45, escala: 1.5f),
             };
 
         }
