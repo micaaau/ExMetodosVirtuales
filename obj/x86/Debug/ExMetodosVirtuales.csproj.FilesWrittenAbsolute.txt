@@ -1,0 +1,10 @@
+/home/micaela/Downloads/ExMetodosVirtuales/obj/x86/Debug/.NETFramework,Version=v4.0.AssemblyAttribute.cs
+/home/micaela/Downloads/ExMetodosVirtuales/obj/x86/Debug/Figuras.Form1.resources
+/home/micaela/Downloads/ExMetodosVirtuales/obj/x86/Debug/ExMetodosVirtuales.Properties.Resources.resources
+/home/micaela/Downloads/ExMetodosVirtuales/bin/Debug/ExMetodosVirtuales.exe.config
+/home/micaela/Downloads/ExMetodosVirtuales/bin/Debug/ExMetodosVirtuales.exe.mdb
+/home/micaela/Downloads/ExMetodosVirtuales/bin/Debug/ExMetodosVirtuales.pdb
+/home/micaela/Downloads/ExMetodosVirtuales/bin/Debug/ExMetodosVirtuales.exe
+/home/micaela/Downloads/ExMetodosVirtuales/obj/x86/Debug/ExMetodosVirtuales.exe
+/home/micaela/Downloads/ExMetodosVirtuales/obj/x86/Debug/ExMetodosVirtuales.exe.mdb
+/home/micaela/Downloads/ExMetodosVirtuales/obj/x86/Debug/ExMetodosVirtuales.pdb
